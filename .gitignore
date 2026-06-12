@@ -6,3 +6,4 @@ dist/
 .DS_Store
 
 .auth/
+scripts/__pycache__/
